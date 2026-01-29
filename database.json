@@ -1,0 +1,299 @@
+{
+  "test1": {
+    "password": "test1",
+    "metrics": {
+      "dAvg": 109.99170124481327,
+      "vAvg": 0.37294370865123727,
+      "isBot": false
+    }
+  },
+  "test2": {
+    "password": "test2",
+    "metrics": {
+      "dAvg": 270.18840579710144,
+      "vAvg": 0.1917523854279286,
+      "isBot": false
+    }
+  },
+  "arya": {
+    "password": "arya",
+    "metrics": {
+      "dAvg": 161.13106796116506,
+      "vAvg": 0.23131945050168143,
+      "isBot": false
+    }
+  },
+  "abin": {
+    "password": "abin",
+    "metrics": {
+      "dAvg": 176.216,
+      "vAvg": 0.6251172386948234,
+      "isBot": false
+    }
+  },
+  "test3": {
+    "password": "test3",
+    "metrics": {
+      "dAvg": 125.45,
+      "vAvg": 0.4123,
+      "isBot": false
+    }
+  },
+  "test4": {
+    "password": "test4",
+    "metrics": {
+      "dAvg": 210.33,
+      "vAvg": 0.2567,
+      "isBot": false
+    }
+  },
+  "ajay": {
+    "password": "ajay",
+    "metrics": {
+      "dAvg": 95.12,
+      "vAvg": 0.5543,
+      "isBot": false
+    }
+  },
+  "test5": {
+    "password": "test5",
+    "metrics": {
+      "dAvg": 145.67,
+      "vAvg": 0.3129,
+      "isBot": false
+    }
+  },
+  "test6": {
+    "password": "test6",
+    "metrics": {
+      "dAvg": 289.99,
+      "vAvg": 0.1876,
+      "isBot": false
+    }
+  },
+  
+  "anna": {
+    "password": "anna",
+    "metrics": {
+      "dAvg": 167.89,
+      "vAvg": 0.3345,
+      "isBot": false
+    }
+  },
+  "saran": {
+    "password": "saran",
+    "metrics": {
+      "dAvg": 198.21,
+      "vAvg": 0.2987,
+      "isBot": false
+    }
+  },
+  "nebin": {
+    "password": "nebin",
+    "metrics": {
+      "dAvg": 134.56,
+      "vAvg": 0.3891,
+      "isBot": false
+    }
+  },
+  "test7": {
+    "password": "test7",
+    "metrics": {
+      "dAvg": 245.67,
+      "vAvg": 0.2234,
+      "isBot": false
+    }
+  },
+  "test8": {
+    "password": "test8",
+    "metrics": {
+      "dAvg": 101.11,
+      "vAvg": 0.5012,
+      "isBot": false
+    }
+  },
+  "kumbla": {
+    "password": "kumbla",
+    "metrics": {
+      "dAvg": 156.78,
+      "vAvg": 0.4123,
+      "isBot": false
+    }
+  },
+  "aju": {
+    "password": "aju",
+    "metrics": {
+      "dAvg": 122.34,
+      "vAvg": 0.4456,
+      "isBot": false
+    }
+  },
+  "bibin": {
+    "password": "bibin",
+    "metrics": {
+      "dAvg": 189.99,
+      "vAvg": 0.3012,
+      "isBot": false
+    }
+  },
+  "pranav": {
+    "password": "pranav",
+    "metrics": {
+      "dAvg": 98.76,
+      "vAvg": 0.6123,
+      "isBot": false
+    }
+  },
+  "luke": {
+    "password": "luke",
+    "metrics": {
+      "dAvg": 143.21,
+      "vAvg": 0.3567,
+      "isBot": false
+    }
+  },
+  "jeffin": {
+    "password": "jeffin",
+    "metrics": {
+      "dAvg": 176.54,
+      "vAvg": 0.2891,
+      "isBot": false
+    }
+  },
+  "sundaran": {
+    "password": "sundaran",
+    "metrics": {
+      "dAvg": 132.10,
+      "vAvg": 0.3987,
+      "isBot": false
+    }
+  },
+  "satya": {
+    "password": "cloud",
+    "metrics": {
+      "dAvg": 154.32,
+      "vAvg": 0.3678,
+      "isBot": false
+    }
+  },
+  "tim_cook": {
+    "password": "supply",
+    "metrics": {
+      "dAvg": 165.43,
+      "vAvg": 0.3345,
+      "isBot": false
+    }
+  },
+  "linus_t": {
+    "password": "linux",
+    "metrics": {
+      "dAvg": 89.01,
+      "vAvg": 0.6789,
+      "isBot": false
+    }
+  },
+  "ada_lovelace": {
+    "password": "code",
+    "metrics": {
+      "dAvg": 145.67,
+      "vAvg": 0.4123,
+      "isBot": false
+    }
+  },
+  "grace_hopper": {
+    "password": "bug",
+    "metrics": {
+      "dAvg": 198.76,
+      "vAvg": 0.2567,
+      "isBot": false
+    }
+  },
+  "alan_turing": {
+    "password": "enigma",
+    "metrics": {
+      "dAvg": 112.34,
+      "vAvg": 0.5012,
+      "isBot": false
+    }
+  },
+  "margaret_h": {
+    "password": "apollo",
+    "metrics": {
+      "dAvg": 167.89,
+      "vAvg": 0.3456,
+      "isBot": false
+    }
+  },
+  "katherine_j": {
+    "password": "orbit",
+    "metrics": {
+      "dAvg": 134.56,
+      "vAvg": 0.4234,
+      "isBot": false
+    }
+  },
+  "mary_jackson": {
+    "password": "nasa",
+    "metrics": {
+      "dAvg": 178.90,
+      "vAvg": 0.3123,
+      "isBot": false
+    }
+  },
+  "dorothy_v": {
+    "password": "fortran",
+    "metrics": {
+      "dAvg": 156.78,
+      "vAvg": 0.3891,
+      "isBot": false
+    }
+  },
+  "guido_v": {
+    "password": "python",
+    "metrics": {
+      "dAvg": 143.21,
+      "vAvg": 0.4012,
+      "isBot": false
+    }
+  },
+  "james_g": {
+    "password": "java",
+    "metrics": {
+      "dAvg": 121.34,
+      "vAvg": 0.4678,
+      "isBot": false
+    }
+  },
+  "bibs": {
+    "password": "bibs",
+    "metrics": {
+      "dAvg": 109.87,
+      "vAvg": 0.5123,
+      "isBot": false
+    }
+  },
+  "deni": {
+    "password": "deni",
+    "metrics": {
+      "dAvg": 187.65,
+      "vAvg": 0.2891,
+      "isBot": false
+    }
+  },
+  "ken": {
+    "password": "kenny",
+    "metrics": {
+      "dAvg": 154.32,
+      "vAvg": 0.3567,
+      "isBot": false
+    }
+  },
+  "test37": {
+    "password": "test37",
+    "metrics": {
+      "dAvg": 165.43,
+      "vAvg": 0.3345,
+      "isBot": false
+    }
+  }
+}
